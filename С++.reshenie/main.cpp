@@ -1,22 +1,17 @@
 #include <iostream>
+#include <string>
 
 int main()
-
 {
-    int veriable1{ 200 };
-    int veriable2{ 500 };
-    
-    std::cout << std::noboolalpha;
-    std::cout << veriable1 == veriable2 << std::endl; //Решение примера.
-    std::cout << veriable1 += veriable2 << std::endl; //Решение примера.
-    std::cout << veriable1 > veriable2 << std::endl; //Решение примера.
-    std::cout << veriable1 < veriable2 << std::endl; //Решение примера.
-    std::cout << veriable1 != veriable2 << std::endl; //Решение примера.
-    std::cout << veriable1 >= veriable2 << std::endl; //Решение примера.
-    std::cout << veriable1 <= veriable2 << std::endl; //Решение примера.
+     // Цикл с пердусловием (while).
+     std::string answer{};
+     while (answer != "NUMBER" && answer != "number")
+     {
+          std::cout <<  "Enter" \"NUMER\" or \"number\" to exit: ";
+          std::getline(std::cin >> std::ws, answer);
+     }
 
-    return EXIT_SUCCESS;
-
+     return EXIT_SUCCESS;
 }
 
 
