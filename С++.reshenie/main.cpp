@@ -10,26 +10,26 @@ do
 } while (d != "0");
 std::cout << "Спасибо!" << std::endl;
 
-    return EXIT_SUCCESS;
 
-int main( int argc, char**)
+    return 0;
+
 std::string answer{};
-while (answer != "32" && answer != "34");
+while (answer != "32" && answer != "34"):
 {
     std::cout << "Enter correct answer to 32/34: " << std::endl;
     std::getline(std::cin >> std::ms, answer);
-    std:cin >> answer;
-    return EXIT_SUCCESS;
+    std::cin >> answer;
+    return 0;
 }
 
 
-int main( int argc, char**)
 std::string s;
 {
     std::cout << "Введите целое число" << std::endl;
-    std::cin << s != '832' << std::endl;
+    std::cin >> s != '832' >> std::endl;
 }
-for 
+
+for ( int counter{ 832 * 1-10 }; counter <= max; ++counter)
 {
     std::cout << '832' * 1-10 << std::endl;
 }
